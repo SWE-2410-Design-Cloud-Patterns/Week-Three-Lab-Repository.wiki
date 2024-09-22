@@ -23,7 +23,7 @@ producing the event, or data such as license plates.
 - [ ] Make sure how you are using the pattern isolates your observers and your subjects. There should be very little communication between 
 your observers and your subjects.
 
-### Constraint Requirements
+## Constraint Requirements
 Your design must satisfy the following constraints:
  - [ ] The challenges should be observers, and you will need to create a subject (not TagEvent) as a separate class.
  - [ ] The subject and observer cannot be the same class.
