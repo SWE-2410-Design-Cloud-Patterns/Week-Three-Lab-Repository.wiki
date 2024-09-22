@@ -1,6 +1,6 @@
 
 ## Implementation Needs
-A major part of this assignment is implementing the Observer Pattern. You are to write your own classes implementing this pattern.
+A major part of this assignment is implementing the Observer Pattern. You are to write your own classes implementing this pattern:
 - [ ] Do not use ```Java.util.Observable``` or ```Java.util.Observer```. You may use your own names for the Observer Pattern; it may be 
 helpful 
 to use names that are specific to the problem such as “CarObserver” or “TagObserver.”
