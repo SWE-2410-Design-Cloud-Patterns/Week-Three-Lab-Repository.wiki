@@ -7,8 +7,8 @@ For this lab, you will be given code that draws cars, buses, and a person moving
 that car’s plate will be used to match letters  in various keywords. The first keyword you will match is “MSOE”. Your implementation 
 will use the Observer Pattern.
 
-## The ```CityMap```
+### The ```CityMap```
 The key class in this is ```CityMap```. It displays a portion of Milwaukee. This map is just for reference - your game pieces will not 
-actually  follow the roads and will even float across the harbor. This map also includes a Museum represented by a rectangular area you 
+actually  follow the roads and will even float across the harbor. This map also includes a ```Museum``` represented by a rectangular area you 
 can walk through. The moving objects are subclasses of the abstract class MobileEntity. We use the term “tagging” to mean colliding with 
-another object. The base class Taggable are those objects that can collide with other objects.
+another object. The base class ```Taggable``` are those objects that can collide with other objects.
