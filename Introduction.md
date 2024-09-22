@@ -12,3 +12,16 @@ The key class in this is ```CityMap```. It displays a portion of Milwaukee. This
 actually  follow the roads and will even float across the harbor. This map also includes a ```Museum``` represented by a rectangular area you 
 can walk through. The moving objects are subclasses of the abstract class MobileEntity. We use the term “tagging” to mean colliding with 
 another object. The base class ```Taggable``` are those objects that can collide with other objects.
+
+### The Given Code
+The code is given to draw the actors on the map. It is essential to implement a simple game based on a tourist visiting the city and
+completing challenges. For this part, the following challenge must be done:
+ - Enter the Art Museum
+
+## The Challenge
+In this challenge, the game displays a picture of The Wood Gatherer whenever the person enters the rectangle representing the location 
+of the Milwaukee Art Museum (MAM). This picture is shown in the status area on the right hand side of the screen.
+
+When the program starts up, it will display just the message Challenge: Find art in the status area. Once the user enters the museum, 
+it will display the woodcutter image. The woodcutter image is available in the repository folder src/mketour/img. You can model the 
+code for loading it after the code that loads the images for the cars, buses, and person.
